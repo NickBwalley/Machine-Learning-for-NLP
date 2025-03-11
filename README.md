@@ -1,64 +1,109 @@
-# Setting Up a `.ipynb` File on Jupyter Notebook with Anaconda
+# Setting Up the Conda Environment for Machine Learning for NLP
 
-This guide provides step-by-step instructions for setting up a `.ipynb` (Jupyter Notebook) file and creating a dedicated environment to run it using Anaconda.
+This guide provides step-by-step instructions for setting up a Conda environment called `ml-for-nlp` using two methods:
 
----
-
-## **Step 1: Install Anaconda**
-
-1. Download and install Anaconda from the official website: [https://www.anaconda.com/products/distribution](https://www.anaconda.com/products/distribution).
-2. Follow the installation instructions for your operating system (Windows, macOS, or Linux).
+- **Method 1:** Creating the environment using the `-n` option (recommended for general use).
+- **Method 2:** Creating the environment inside your project folder using the `-p` option (recommended for project-specific environments).
 
 ---
 
-## **Step 2: Launch Anaconda Navigator**
+## Method 1: Creating the Environment Using `-n` (Recommended)
 
-1. Open **Anaconda Navigator** from your applications menu or by searching for it.
-2. From the Anaconda Navigator dashboard, click the **Launch** button under the Jupyter Notebook icon.
+### Step 1: Open Anaconda Prompt (or Terminal)
 
----
-
-## **Step 3: Create a New Environment (Optional but Recommended)**
-
-## Creating a dedicated environment ensures that your dependencies are isolated.
-
-## 1. Open **Anaconda Prompt** (Windows) or **Terminal** (macOS/Linux).
-
-## 2. Create a new environment using the following command:
+### Step 2: Create the Environment
 
 ```bash
-conda create -n myenv python=3.x
+conda create -n ml-for-nlp python=3.11
 ```
 
-## 3. Activate the environment:
+### Step 3: Activate the Environment
 
-```
-conda activate myenv
-```
-
-### Install Jupyter Notebook in the environment:
-
-```
-conda install jupyter
+```bash
+conda activate ml-for-nlp
 ```
 
-## 4. Launch Jupyter Notebook
+### Step 4: Install Jupyter Notebook and Jupyter Lab
 
+```bash
+conda install -c conda-forge notebook jupyterlab
 ```
+
+### Step 5: Install Common NLP Libraries (Optional)
+
+```bash
+pip install numpy pandas scikit-learn matplotlib seaborn nltk spacy
+```
+
+### Step 6: Register the Environment as a Jupyter Kernel
+
+```bash
+pip install ipykernel
+python -m ipykernel install --user --name=ml-for-nlp --display-name "Python (ml-for-nlp)"
+```
+
+---
+
+## Method 2: Creating the Environment Using `-p` (For Custom Folder Location)
+
+### Step 1: Open Anaconda Prompt (or Terminal)
+
+### Step 2: Create the Environment in the Project Folder
+
+```bash
+conda create -p venv python=3.11
+```
+
+### Step 3: Activate the Environment
+
+```bash
+conda activate venv
+```
+
+### Step 3.1: De-Activate the Environment
+
+```bash
+conda deactivate
+```
+
+### Step 4: Install Jupyter Notebook and Jupyter Lab
+
+```bash
+conda install -c conda-forge notebook jupyterlab
+```
+
+### Step 5: Install Common NLP Libraries (Optional)
+
+```bash
+pip install numpy pandas scikit-learn matplotlib seaborn nltk spacy
+```
+
+### Step 6: Register the Environment as a Jupyter Kernel
+
+```bash
+pip install ipykernel
+python -m ipykernel install --user --name=ml-for-nlp --display-name "Python (ml-for-nlp)"
+```
+
+---
+
+## Running Jupyter Notebook or Jupyter Lab
+
+To launch Jupyter Notebook:
+
+```bash
 jupyter notebook
 ```
 
-## 5. Activate your environment:
+To launch Jupyter Lab:
 
-```
-conda activate myenv
+```bash
+jupyter lab
 ```
 
-## 6. Deactivate the Environment (Optional)
+---
 
-```
-conda deactivate
-```
+✅ Following these steps will ensure your Conda environment is correctly set up for working on NLP projects. 🚀
 
 # Other useful commands.
 
