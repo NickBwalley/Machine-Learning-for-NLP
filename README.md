@@ -59,3 +59,45 @@ conda activate myenv
 ```
 conda deactivate
 ```
+
+# Other useful commands.
+
+## To check which packages are installed in your current Conda environment, you can use the following command:
+
+```
+conda list
+```
+
+- This command will display a list of all the packages installed in the active Conda environment, along with their versions and build information.
+
+## If you want to check the installed packages in a specific environment (without activating it), use:
+
+```
+conda list -n myenv
+```
+
+- Replace myenv with the name of your environment.
+
+## Check if a specific package is installed:
+
+#### To check if a specific package (e.g., numpy) is installed, use:
+
+```
+conda list numpy
+```
+
+## Export the list of installed packages to a file:
+
+#### You can export the list of installed packages to a file (e.g., environment.txt) for sharing or recreating the environment:
+
+```
+conda list --export > environment.txt
+```
+
+## Check installed packages in pip (if used in the environment):
+
+#### If you installed some packages using pip, you can check them with:
+
+```
+pip list
+```
