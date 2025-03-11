@@ -4,57 +4,57 @@ This guide provides step-by-step instructions for setting up a `.ipynb` (Jupyter
 
 ---
 
-#### **Step 1: Install Anaconda**
+## **Step 1: Install Anaconda**
 
 1. Download and install Anaconda from the official website: [https://www.anaconda.com/products/distribution](https://www.anaconda.com/products/distribution).
 2. Follow the installation instructions for your operating system (Windows, macOS, or Linux).
 
 ---
 
-#### **Step 2: Launch Anaconda Navigator**
+## **Step 2: Launch Anaconda Navigator**
 
 1. Open **Anaconda Navigator** from your applications menu or by searching for it.
 2. From the Anaconda Navigator dashboard, click the **Launch** button under the Jupyter Notebook icon.
 
 ---
 
-#### **Step 3: Create a New Environment (Optional but Recommended)**
+## **Step 3: Create a New Environment (Optional but Recommended)**
 
-#### Creating a dedicated environment ensures that your dependencies are isolated.
+## Creating a dedicated environment ensures that your dependencies are isolated.
 
-#### 1. Open **Anaconda Prompt** (Windows) or **Terminal** (macOS/Linux).
+## 1. Open **Anaconda Prompt** (Windows) or **Terminal** (macOS/Linux).
 
-#### 2. Create a new environment using the following command:
+## 2. Create a new environment using the following command:
 
 ```bash
 conda create -n myenv python=3.x
 ```
 
-#### 3. Activate the environment:
+## 3. Activate the environment:
 
 ```
 conda activate myenv
 ```
 
-##### Install Jupyter Notebook in the environment:
+### Install Jupyter Notebook in the environment:
 
 ```
 conda install jupyter
 ```
 
-#### 4. Launch Jupyter Notebook
+## 4. Launch Jupyter Notebook
 
 ```
 jupyter notebook
 ```
 
-#### 5. Activate your environment:
+## 5. Activate your environment:
 
 ```
 conda activate myenv
 ```
 
-#### 6. Deactivate the Environment (Optional)
+## 6. Deactivate the Environment (Optional)
 
 ```
 conda deactivate
