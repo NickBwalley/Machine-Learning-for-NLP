@@ -51,19 +51,13 @@ python -m ipykernel install --user --name=ml-for-nlp --display-name "Python (ml-
 ### Step 2: Create the Environment in the Project Folder
 
 ```bash
-conda create -p venv python=3.11
+conda create -p D:/Machine-Learning-for-NLP/venv python=3.11
 ```
 
 ### Step 3: Activate the Environment
 
 ```bash
-conda activate venv
-```
-
-### Step 3.1: De-Activate the Environment
-
-```bash
-conda deactivate
+conda activate D:/Machine-Learning-for-NLP/venv
 ```
 
 ### Step 4: Install Jupyter Notebook and Jupyter Lab
